@@ -55,3 +55,16 @@ bundle exec jekyll serve
 ```
 
 Then open `http://localhost:4000/thc/`.
+
+## Updating the Value Database
+
+Per-pillar CSV source files live in `assets/db/csv/` (`love.csv`, `compassion.csv`, `integrity.csv`, `justice.csv`, `respect.csv`, `responsibility.csv`, `wisdom.csv`, `courage.csv`). Whenever you place updated CSVs into `assets/db/csv/`, run:
+
+```powershell
+python scripts/build_value_db.py
+```
+
+This rebuilds:
+- `assets/db/values.db` (SQLite 3 with a `pillars` table, separate tables per pillar, and an `all_entries` view — queried directly in the browser via `/values/`)
+- `assets/db/values.json` and `assets/db/pillars/<slug>.json`
+- `assets/db/values.csv` and `assets/db/schema.json`

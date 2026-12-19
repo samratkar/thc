@@ -1,0 +1,13 @@
+{
+  "pillar": {
+    "id": 8,
+    "slug": "courage",
+    "name": "Courage",
+    "table_name": "courage",
+    "csv_file": "csv/courage.csv",
+    "source_file_id": "1d_zdrUNLoYEgqnaUqNkTVZEY9tD8BllrFRxobwTdCzM",
+    "entry_count": 0,
+    "status": "empty"
+  },
+  "entries": []
+}

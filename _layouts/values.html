@@ -1,0 +1,86 @@
+---
+layout: default
+---
+
+<section class="page-article values-page">
+  <div class="container">
+    <header class="values-header">
+      <p class="eyebrow">{{ page.eyebrow | default: "Structured Wisdom Engine" }}</p>
+      <h1 class="page-title">{{ page.title }}</h1>
+      {% if page.subtitle %}
+        <p class="page-subtitle">{{ page.subtitle }}</p>
+      {% endif %}
+
+      <div id="vdb-stats" class="vdb-stats" aria-live="polite">
+        <div class="vdb-stat">
+          <span class="vdb-stat-num" id="stat-entries">271</span>
+          <span class="vdb-stat-label">Curated Entries</span>
+        </div>
+        <div class="vdb-stat">
+          <span class="vdb-stat-num" id="stat-pillars">6 / 8</span>
+          <span class="vdb-stat-label">Active Pillars</span>
+        </div>
+        <div class="vdb-stat">
+          <span class="vdb-stat-num" id="stat-values">170</span>
+          <span class="vdb-stat-label">Distinct Values</span>
+        </div>
+        <div class="vdb-stat">
+          <span class="vdb-stat-num" id="stat-authors">127</span>
+          <span class="vdb-stat-label">Authors &amp; Thinkers</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="vdb-controls" aria-label="Filter Value Database">
+      <div id="vdb-pillars" class="vdb-pillars" role="tablist" aria-label="Core Pillars"></div>
+
+      <div class="vdb-toolbar">
+        <div class="vdb-search-wrap">
+          <label class="sr-only" for="vdb-search">Search quotes, values, authors, or books</label>
+          <input
+            id="vdb-search"
+            class="vdb-input"
+            type="search"
+            placeholder="Search by value, quote, author, book, or reflection..."
+            autocomplete="off"
+          >
+        </div>
+
+        <div class="vdb-select-wrap">
+          <label class="sr-only" for="vdb-value-filter">Filter by specific value</label>
+          <select id="vdb-value-filter" class="vdb-select">
+            <option value="">All Values</option>
+          </select>
+        </div>
+
+        <button id="vdb-random" class="btn btn-secondary vdb-btn" type="button">Random Reflection</button>
+        <button id="vdb-reset" class="btn btn-secondary vdb-btn" type="button" hidden>Reset</button>
+      </div>
+
+      <div class="vdb-status-bar">
+        <p id="vdb-count" class="vdb-count">Loading values.db&hellip;</p>
+        <span id="vdb-engine" class="vdb-engine" hidden></span>
+        <a id="vdb-csv-link" class="text-link vdb-download-link" href="{{ '/assets/db/values.csv' | relative_url }}" target="_blank" rel="noopener">CSV</a>
+        <span class="vdb-sep" aria-hidden="true">&middot;</span>
+        <a class="text-link vdb-download-link" href="{{ '/assets/db/values.json' | relative_url }}" target="_blank" rel="noopener">JSON</a>
+        <span class="vdb-sep" aria-hidden="true">&middot;</span>
+        <a class="text-link vdb-download-link" href="{{ '/assets/db/values.db' | relative_url }}" download>SQLite (.db)</a>
+      </div>
+    </section>
+
+    <div id="vdb-spotlight" class="vdb-spotlight" hidden></div>
+    <div id="vdb-grid" class="vdb-grid" aria-live="polite"></div>
+    <div id="vdb-empty" class="prose-card vdb-empty" hidden></div>
+  </div>
+</section>
+
+<script>
+  window.THC_VALUE_DB_CONFIG = {
+    sqliteUrl: "{{ '/assets/db/values.db' | relative_url }}",
+    jsonUrl: "{{ '/assets/db/values.json' | relative_url }}",
+    csvBaseUrl: "{{ '/assets/db/' | relative_url }}",
+    sqlJsCdn: "https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/"
+  };
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js" defer></script>
+<script src="{{ '/assets/js/values-browser.js' | relative_url }}" defer></script>

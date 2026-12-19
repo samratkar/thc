@@ -1,0 +1,136 @@
+{
+  "name": "THC Value Database",
+  "generated_at": "2026-12-19T20:23:16Z",
+  "source_folder": "https://drive.google.com/drive/u/0/folders/1M2X9_-B2v05I2VIc8q4xx6F4wyBPsCmE",
+  "summary": {
+    "total_pillars": 8,
+    "populated_pillars": 6,
+    "total_entries": 271,
+    "distinct_values_count": 170,
+    "distinct_authors_count": 127
+  },
+  "files": {
+    "sqlite": "values.db",
+    "json": "values.json",
+    "csv": "values.csv",
+    "per_pillar_csv": "csv/<slug>.csv",
+    "per_pillar_json": "pillars/<slug>.json"
+  },
+  "sqlite": {
+    "metadata_table": {
+      "pillars": [
+        "id",
+        "slug",
+        "name",
+        "table_name",
+        "csv_file",
+        "source_file_id",
+        "entry_count",
+        "status"
+      ]
+    },
+    "pillar_tables": [
+      "love",
+      "compassion",
+      "integrity",
+      "justice",
+      "respect",
+      "responsibility",
+      "wisdom",
+      "courage"
+    ],
+    "pillar_table_columns": [
+      "sr_num",
+      "value",
+      "quote",
+      "book",
+      "author",
+      "explanation"
+    ],
+    "views": [
+      "all_entries"
+    ]
+  },
+  "pillars": [
+    {
+      "id": 1,
+      "slug": "love",
+      "name": "Love",
+      "table_name": "love",
+      "csv_file": "csv/love.csv",
+      "source_file_id": "1LoaXNa_ucFCXJXc9vv0rLCktEYzv7uJZG_PjChv7F0M",
+      "entry_count": 71,
+      "status": "populated"
+    },
+    {
+      "id": 2,
+      "slug": "compassion",
+      "name": "Compassion",
+      "table_name": "compassion",
+      "csv_file": "csv/compassion.csv",
+      "source_file_id": "1qSnaUsyQV9CBPHSnm3MDIOJyYtB1L_8qk3fvmx_1T0M",
+      "entry_count": 40,
+      "status": "populated"
+    },
+    {
+      "id": 3,
+      "slug": "integrity",
+      "name": "Integrity",
+      "table_name": "integrity",
+      "csv_file": "csv/integrity.csv",
+      "source_file_id": "1qZWE6O1_Pe0EBS0K28wYFd2zxrKNMgkXD036WZzpNE8",
+      "entry_count": 40,
+      "status": "populated"
+    },
+    {
+      "id": 4,
+      "slug": "justice",
+      "name": "Justice",
+      "table_name": "justice",
+      "csv_file": "csv/justice.csv",
+      "source_file_id": "1tdW2v3EuZ08xfRIEsljxlfJucUYPXEi7lhvZhOTPl2s",
+      "entry_count": 40,
+      "status": "populated"
+    },
+    {
+      "id": 5,
+      "slug": "respect",
+      "name": "Respect",
+      "table_name": "respect",
+      "csv_file": "csv/respect.csv",
+      "source_file_id": "1K1iRSolHapBEYenaAdk4uHMuBOa8ceFFLj_kSm_FH3w",
+      "entry_count": 40,
+      "status": "populated"
+    },
+    {
+      "id": 6,
+      "slug": "responsibility",
+      "name": "Responsibility",
+      "table_name": "responsibility",
+      "csv_file": "csv/responsibility.csv",
+      "source_file_id": "1yBGpPj43RDexrN405BcxCV9tvoWQpLnjN2uZLCqKZ5k",
+      "entry_count": 40,
+      "status": "populated"
+    },
+    {
+      "id": 7,
+      "slug": "wisdom",
+      "name": "Wisdom",
+      "table_name": "wisdom",
+      "csv_file": "csv/wisdom.csv",
+      "source_file_id": "13RHAhR0eRmKJr0z3IDT2dlPEBoRh-PNiFg9eQjoUU9Q",
+      "entry_count": 0,
+      "status": "empty"
+    },
+    {
+      "id": 8,
+      "slug": "courage",
+      "name": "Courage",
+      "table_name": "courage",
+      "csv_file": "csv/courage.csv",
+      "source_file_id": "1d_zdrUNLoYEgqnaUqNkTVZEY9tD8BllrFRxobwTdCzM",
+      "entry_count": 0,
+      "status": "empty"
+    }
+  ]
+}

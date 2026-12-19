@@ -1,0 +1,13 @@
+{
+  "pillar": {
+    "id": 7,
+    "slug": "wisdom",
+    "name": "Wisdom",
+    "table_name": "wisdom",
+    "csv_file": "csv/wisdom.csv",
+    "source_file_id": "13RHAhR0eRmKJr0z3IDT2dlPEBoRh-PNiFg9eQjoUU9Q",
+    "entry_count": 0,
+    "status": "empty"
+  },
+  "entries": []
+}

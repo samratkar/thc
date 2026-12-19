@@ -57,6 +57,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+  - scripts/
   - vendor/
   - node_modules/
   - .sass-cache/
