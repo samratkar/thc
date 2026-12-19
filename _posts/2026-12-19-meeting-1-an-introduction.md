@@ -37,3 +37,5 @@ Join us for our first meeting to connect, discuss the objectives of THC, and bra
 ---
 
 We look forward to seeing you there! *In-Person & Online • All Are Welcome*
+
+
