@@ -1,0 +1,79 @@
+---
+layout: default
+---
+
+<section class="page-article">
+  <div class="container">
+    <header class="page-header">
+      {% if page.eyebrow %}
+        <p class="eyebrow">{{ page.eyebrow }}</p>
+      {% endif %}
+      <h1 class="page-title">{{ page.title }}</h1>
+      {% if page.subtitle %}
+        <p class="page-subtitle">{{ page.subtitle }}</p>
+      {% endif %}
+    </header>
+
+    {% if content and content != "" %}
+      <div class="prose-card prose-card-compact">
+        <div class="prose">
+          {{ content }}
+        </div>
+      </div>
+    {% endif %}
+
+    {% if page.filter_category %}
+      {% assign listed_posts = site.categories[page.filter_category] %}
+    {% else %}
+      {% assign listed_posts = site.posts %}
+    {% endif %}
+
+    {% if listed_posts and listed_posts.size > 0 %}
+      <div class="card-grid archive-grid">
+        {% for post in listed_posts %}
+          <article class="post-card">
+            <p class="card-meta">
+              {% if post.event_date %}{{ post.event_date }}{% else %}{{ post.date | date: "%B %-d, %Y" }}{% endif %}
+              {% if post.categories.size > 0 %}
+                &middot; {{ post.categories | first | capitalize }}
+              {% endif %}
+            </p>
+            <h2 class="card-title">
+              <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+            </h2>
+            <p class="card-excerpt">{{ post.subtitle | default: post.excerpt | strip_html | truncatewords: 32 }}</p>
+            <a class="card-link" href="{{ post.url | relative_url }}">Read more &rarr;</a>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="prose-card">
+        <p class="muted">No entries published here yet.</p>
+      </div>
+    {% endif %}
+
+    {% if page.show_pages %}
+      <div class="archive-pages">
+        <div class="section-header">
+          <p class="eyebrow">Standalone</p>
+          <h2>All Pages</h2>
+        </div>
+        <div class="pages-list">
+          {% for p in site.pages %}
+            {% if p.title and p.url != '/' and p.url != '/404.html' and p.hidden != true and p.ext != '.scss' and p.ext != '.css' and p.ext != '.xml' %}
+              <a class="page-row" href="{{ p.url | relative_url }}">
+                <div>
+                  <span class="page-row-title">{{ p.title }}</span>
+                  {% if p.subtitle or p.description %}
+                    <span class="page-row-desc">{{ p.subtitle | default: p.description }}</span>
+                  {% endif %}
+                </div>
+                <span class="page-row-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>

@@ -1,0 +1,68 @@
+---
+layout: default
+---
+
+<article class="page-article">
+  <div class="container">
+    <header class="page-header">
+      <p class="eyebrow">
+        <a href="{{ '/writings/' | relative_url }}">Writings</a>
+        {% if page.categories.size > 0 %}
+          / {{ page.categories | first | capitalize }}
+        {% endif %}
+      </p>
+      <h1 class="page-title">{{ page.title }}</h1>
+      {% if page.subtitle %}
+        <p class="page-subtitle">{{ page.subtitle }}</p>
+      {% endif %}
+      <p class="page-meta">
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+        {% if page.author %} &middot; {{ page.author }}{% endif %}
+        {% assign words = content | number_of_words %}
+        {% assign mins = words | divided_by: 200 %}
+        {% if mins < 1 %}{% assign mins = 1 %}{% endif %}
+        &middot; {{ mins }} min read
+      </p>
+    </header>
+
+    {% if page.image %}
+      <figure class="article-cover">
+        <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}">
+        {% if page.image_caption %}
+          <figcaption>{{ page.image_caption }}</figcaption>
+        {% endif %}
+      </figure>
+    {% endif %}
+
+    <div class="prose-card">
+      <div class="prose">
+        {{ content }}
+      </div>
+
+      {% if page.tags.size > 0 %}
+        <div class="tag-list">
+          {% for tag in page.tags %}
+            <span class="tag">#{{ tag }}</span>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+
+    {% if page.previous or page.next %}
+      <nav class="post-nav" aria-label="Post navigation">
+        <div class="post-nav-item">
+          {% if page.previous %}
+            <span class="post-nav-label">&larr; Previous</span>
+            <a href="{{ page.previous.url | relative_url }}">{{ page.previous.title }}</a>
+          {% endif %}
+        </div>
+        <div class="post-nav-item post-nav-next">
+          {% if page.next %}
+            <span class="post-nav-label">Next &rarr;</span>
+            <a href="{{ page.next.url | relative_url }}">{{ page.next.title }}</a>
+          {% endif %}
+        </div>
+      </nav>
+    {% endif %}
+  </div>
+</article>

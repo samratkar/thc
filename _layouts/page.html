@@ -1,0 +1,39 @@
+---
+layout: default
+---
+
+<article class="page-article">
+  <div class="container">
+    <header class="page-header">
+      {% if page.eyebrow %}
+        <p class="eyebrow">{{ page.eyebrow }}</p>
+      {% endif %}
+      <h1 class="page-title">{{ page.title }}</h1>
+      {% if page.subtitle %}
+        <p class="page-subtitle">{{ page.subtitle }}</p>
+      {% endif %}
+      {% if page.date or page.author %}
+        <p class="page-meta">
+          {% if page.date %}{{ page.date | date: "%B %-d, %Y" }}{% endif %}
+          {% if page.date and page.author %} &middot; {% endif %}
+          {% if page.author %}{{ page.author }}{% endif %}
+        </p>
+      {% endif %}
+    </header>
+
+    {% if page.image %}
+      <figure class="article-cover">
+        <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}">
+        {% if page.image_caption %}
+          <figcaption>{{ page.image_caption }}</figcaption>
+        {% endif %}
+      </figure>
+    {% endif %}
+
+    <div class="prose-card">
+      <div class="prose">
+        {{ content }}
+      </div>
+    </div>
+  </div>
+</article>

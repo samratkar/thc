@@ -1,0 +1,64 @@
+title: THC — The Human Collective
+short_title: THC
+tagline: Reclaiming humanity
+description: >-
+  The Human Collective (THC) is a community gathering to reconnect, reflect,
+  and reclaim our shared humanity.
+url: "https://samratkar.github.io"
+baseurl: "/thc"
+
+# Brand & visual assets
+logo: /assets/images/thc-logo.png
+favicon: /assets/images/favicon.svg
+repository: samratkar/thc
+
+# Permalinks & publishing defaults
+permalink: /writings/:year/:month/:day/:title/
+timezone: Asia/Kolkata
+future: true
+
+# GitHub Pages compatible plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-optional-front-matter
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
+
+# Allow dropping plain .md or .html files anywhere without boilerplate front matter
+optional_front_matter:
+  remove_originals: false
+
+titles_from_headings:
+  enabled: true
+  strip_title: true
+  collections: true
+
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "The Human Collective"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/
+  - node_modules/
+  - .sass-cache/
+  - .jekyll-cache/
+  - .jekyll-metadata

@@ -1,0 +1,152 @@
+---
+layout: default
+---
+
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-logo-wrap">
+      <img
+        src="{{ site.logo | relative_url }}"
+        alt="THC — The Human Collective: Reclaiming humanity"
+        class="hero-logo"
+        width="340"
+        height="340"
+      >
+    </div>
+
+    <div class="hero-copy">
+      <p class="eyebrow">The Human Collective</p>
+      <h1 class="hero-title">{{ page.hero_title | default: "Reclaiming humanity." }}</h1>
+      {% if page.hero_subtitle %}
+        <p class="hero-subtitle">{{ page.hero_subtitle }}</p>
+      {% endif %}
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ '/gatherings/' | relative_url }}">Upcoming Gatherings</a>
+        <a class="btn btn-secondary" href="{{ '/writings/' | relative_url }}">Read Writings &amp; Pages</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% assign latest_gathering = site.categories.gatherings | first %}
+{% if latest_gathering %}
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">Featured Gathering</p>
+      <h2>Next in the Collective</h2>
+    </div>
+
+    <article class="feature-card">
+      <div class="feature-card-body">
+        <p class="card-meta">{% if latest_gathering.event_date %}{{ latest_gathering.event_date }}{% else %}{{ latest_gathering.date | date: "%A, %B %-d, %Y" }}{% endif %}{% if latest_gathering.time %} &middot; {{ latest_gathering.time }}{% endif %}</p>
+        <h3 class="feature-title">
+          <a href="{{ latest_gathering.url | relative_url }}">{{ latest_gathering.title }}</a>
+        </h3>
+        {% if latest_gathering.subtitle or latest_gathering.excerpt %}
+          <p class="feature-excerpt">{{ latest_gathering.subtitle | default: latest_gathering.excerpt | strip_html | truncatewords: 36 }}</p>
+        {% endif %}
+        {% if latest_gathering.venue or latest_gathering.virtual %}
+          <div class="detail-pills">
+            {% if latest_gathering.venue %}
+              <span class="detail-pill"><strong>In-Person:</strong> {{ latest_gathering.venue }}</span>
+            {% endif %}
+            {% if latest_gathering.virtual %}
+              <span class="detail-pill"><strong>Online:</strong> {{ latest_gathering.virtual }}</span>
+            {% endif %}
+          </div>
+        {% endif %}
+        <div class="feature-actions">
+          <a class="btn btn-primary" href="{{ latest_gathering.url | relative_url }}">View Gathering Details</a>
+          {% if latest_gathering.meet_url %}
+            <a class="btn btn-secondary" href="{{ latest_gathering.meet_url }}" target="_blank" rel="noopener">Join Google Meet</a>
+          {% endif %}
+        </div>
+      </div>
+      {% if latest_gathering.image %}
+        <a class="feature-card-media" href="{{ latest_gathering.url | relative_url }}">
+          <img src="{{ latest_gathering.image | relative_url }}" alt="{{ latest_gathering.title | escape }}">
+        </a>
+      {% endif %}
+    </article>
+  </div>
+</section>
+{% endif %}
+
+{% if content and content != "" %}
+<section class="section section-prose">
+  <div class="container">
+    <div class="prose-card">
+      <div class="prose">
+        {{ content }}
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if site.posts.size > 0 %}
+<section class="section">
+  <div class="container">
+    <div class="section-header section-header-row">
+      <div>
+        <p class="eyebrow">Journal &amp; Dispatches</p>
+        <h2>Recent Posts</h2>
+      </div>
+      <a class="text-link" href="{{ '/writings/' | relative_url }}">All posts &rarr;</a>
+    </div>
+
+    <div class="card-grid">
+      {% for post in site.posts limit:6 %}
+        <article class="post-card">
+          <p class="card-meta">
+            {% if post.event_date %}{{ post.event_date }}{% else %}{{ post.date | date: "%b %-d, %Y" }}{% endif %}
+            {% if post.categories.size > 0 %}
+              &middot; {{ post.categories | first | capitalize }}
+            {% endif %}
+          </p>
+          <h3 class="card-title">
+            <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          </h3>
+          <p class="card-excerpt">{{ post.subtitle | default: post.excerpt | strip_html | truncatewords: 26 }}</p>
+          <a class="card-link" href="{{ post.url | relative_url }}">Read more &rarr;</a>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% assign published_pages_count = 0 %}
+{% for p in site.pages %}
+  {% if p.title and p.url != '/' and p.url != '/404.html' and p.hidden != true and p.ext != '.scss' and p.ext != '.css' and p.ext != '.xml' %}
+    {% assign published_pages_count = published_pages_count | plus: 1 %}
+  {% endif %}
+{% endfor %}
+
+{% if published_pages_count > 0 %}
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">Directory</p>
+      <h2>Published Pages</h2>
+    </div>
+
+    <div class="pages-list">
+      {% for p in site.pages %}
+        {% if p.title and p.url != '/' and p.url != '/404.html' and p.hidden != true and p.ext != '.scss' and p.ext != '.css' and p.ext != '.xml' %}
+          <a class="page-row" href="{{ p.url | relative_url }}">
+            <div>
+              <span class="page-row-title">{{ p.title }}</span>
+              {% if p.subtitle or p.description %}
+                <span class="page-row-desc">{{ p.subtitle | default: p.description }}</span>
+              {% endif %}
+            </div>
+            <span class="page-row-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
