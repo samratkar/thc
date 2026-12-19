@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-label="The Value-Action Gap: Bridging Intellectual Understanding of Values to Lived Daily Practice">
+  <defs>
+    <style>
+      .bg { fill: #f3f1ec; }
+      .frame { fill: none; stroke: #080808; stroke-opacity: 0.14; stroke-width: 1.5; }
+      .title { font-family: 'Archivo Black', 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: 800; fill: #080808; letter-spacing: 0.5px; text-anchor: middle; }
+      .subtitle { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #6e6b65; letter-spacing: 2px; text-anchor: middle; }
+      .bank-head { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #080808; }
+      .bank-sub { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #55524d; }
+      .pill { fill: #e4e2dd; stroke: #080808; stroke-opacity: 0.2; stroke-width: 1.2; }
+      .pill-text { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #080808; text-anchor: middle; }
+      .bridge-title { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #080808; text-anchor: middle; }
+      .bridge-sub { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #55524d; text-anchor: middle; }
+      .chasm-label { font-family: 'Archivo Black', 'Segoe UI', Arial, sans-serif; font-size: 15px; fill: #080808; letter-spacing: 1px; text-anchor: middle; }
+      .inv-title { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #f3f1ec; }
+      .inv-sub { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 500; fill: #c8c4bc; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="960" height="560" rx="18"/>
+  <rect class="frame" x="1" y="1" width="958" height="558" rx="17"/>
+
+  <!-- Header -->
+  <text class="title" x="480" y="46">THE VALUE–ACTION GAP</text>
+  <text class="subtitle" x="480" y="70">FROM ABSTRACT IDEALS TO LIVED DAILY PRACTICE</text>
+  <line x1="60" y1="88" x2="900" y2="88" stroke="#080808" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Left & Right Cliffs -->
+  <path d="M24,250 L292,250 L328,335 L292,430 L322,534 L24,534 Z" fill="#080808"/>
+  <path d="M668,250 L936,250 L936,534 L638,534 L668,430 L632,335 Z" fill="#1f1e1c"/>
+
+  <!-- Chasm Center Ground -->
+  <rect x="330" y="476" width="300" height="50" rx="12" fill="#e4e2dd" stroke="#080808" stroke-opacity="0.18" stroke-width="1.2"/>
+  <text class="chasm-label" x="480" y="500">THE VALUE–ACTION GAP</text>
+  <text class="bridge-sub" x="480" y="516">Cognitive overload, digital loops &amp; isolation</text>
+
+  <!-- LEFT BANK: INTELLECTUAL UNDERSTANDING -->
+  <text class="bank-head" x="42" y="128">Intellectual Understanding</text>
+  <text class="bank-head" x="42" y="148">of Values</text>
+
+  <!-- Value Pills -->
+  <rect class="pill" x="42" y="164" width="96" height="28" rx="14"/>
+  <text class="pill-text" x="90" y="182">Compassion</text>
+  <rect class="pill" x="146" y="164" width="80" height="28" rx="14"/>
+  <text class="pill-text" x="186" y="182">Integrity</text>
+  <rect class="pill" x="234" y="164" width="76" height="28" rx="14"/>
+  <text class="pill-text" x="272" y="182">Honesty</text>
+
+  <text class="bank-sub" x="42" y="218">Knowing what ought to be done</text>
+  <text class="bank-sub" x="42" y="235">without social scaffolding</text>
+
+  <!-- Left Cliff Interior Cards (Friction) -->
+  <rect x="44" y="276" width="224" height="66" rx="10" fill="#1c1b19" stroke="#e4e2dd" stroke-opacity="0.18"/>
+  <rect x="58" y="293" width="22" height="16" rx="2" fill="none" stroke="#e4e2dd" stroke-width="1.6"/>
+  <line x1="65" y1="313" x2="73" y2="313" stroke="#e4e2dd" stroke-width="1.6"/>
+  <text class="inv-title" x="92" y="304">Attention Fragmentation</text>
+  <text class="inv-sub" x="92" y="321">High-dopamine digital loops</text>
+
+  <rect x="44" y="358" width="224" height="66" rx="10" fill="#1c1b19" stroke="#e4e2dd" stroke-opacity="0.18"/>
+  <circle cx="69" cy="391" r="10" fill="none" stroke="#e4e2dd" stroke-width="1.6"/>
+  <line x1="69" y1="385" x2="69" y2="391" stroke="#e4e2dd" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="69" y1="391" x2="74" y2="394" stroke="#e4e2dd" stroke-width="1.6" stroke-linecap="round"/>
+  <text class="inv-title" x="92" y="386">Low Reflective Bandwidth</text>
+  <text class="inv-sub" x="92" y="403">Exhaustion &amp; workplace stress</text>
+
+  <rect x="44" y="440" width="224" height="66" rx="10" fill="#1c1b19" stroke="#e4e2dd" stroke-opacity="0.18"/>
+  <rect x="61" y="463" width="16" height="16" rx="2" fill="none" stroke="#e4e2dd" stroke-width="1.6"/>
+  <text class="inv-title" x="92" y="468">Nuclear Isolation</text>
+  <text class="inv-sub" x="92" y="485">No offline community reinforcement</text>
+
+  <!-- RIGHT BANK: LIVED DAILY PRACTICE -->
+  <text class="bank-head" x="918" y="128" text-anchor="end">Lived Daily Practice</text>
+  <text class="bank-sub" x="918" y="152" text-anchor="end">Embodying human values in</text>
+  <text class="bank-sub" x="918" y="169" text-anchor="end">work, family, and civic life</text>
+
+  <rect class="pill" x="676" y="188" width="116" height="28" rx="14"/>
+  <text class="pill-text" x="734" y="206">Mutual Care</text>
+  <rect class="pill" x="800" y="188" width="118" height="28" rx="14"/>
+  <text class="pill-text" x="859" y="206">Moral Agency</text>
+
+  <!-- Right Cliff Interior Cards (Lived Actions) -->
+  <rect x="692" y="276" width="224" height="66" rx="10" fill="#e4e2dd"/>
+  <path d="M715 304 c-4 -5 -11 -2 -11 4 c0 5 11 12 11 12 s11 -7 11 -12 c0 -6 -7 -9 -11 -4 z" fill="#080808"/>
+  <text class="label-bold" x="738" y="304" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#080808">Compassionate Action</text>
+  <text class="bank-sub" x="738" y="321" font-size="10.5">Empathy in high-stress moments</text>
+
+  <rect x="692" y="358" width="224" height="66" rx="10" fill="#e4e2dd"/>
+  <circle cx="715" cy="391" r="10" fill="none" stroke="#080808" stroke-width="2"/>
+  <path d="M710 391 L714 395 L721 387" fill="none" stroke="#080808" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="label-bold" x="738" y="386" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#080808">Civic Micro-Sprints</text>
+  <text class="bank-sub" x="738" y="403" font-size="10.5">Neighborhood &amp; ecological care</text>
+
+  <rect x="692" y="440" width="224" height="66" rx="10" fill="#e4e2dd"/>
+  <circle cx="710" cy="469" r="4.5" fill="#080808"/>
+  <circle cx="722" cy="469" r="4.5" fill="#080808"/>
+  <path d="M704 481 c0 -4 12 -4 12 0 M716 481 c0 -4 12 -4 12 0" fill="none" stroke="#080808" stroke-width="1.8" stroke-linecap="round"/>
+  <text class="label-bold" x="738" y="468" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#080808">Constructive Dialogue</text>
+  <text class="bank-sub" x="738" y="485" font-size="10.5">Intentional &amp; honest presence</text>
+
+  <!-- UPPER BRIDGE: BEHAVIORAL SCAFFOLDING -->
+  <text class="bridge-title" x="480" y="210">Behavioral Scaffolding</text>
+  <text class="bridge-sub" x="480" y="227">Intent Helper AI · Morning Prompts · Evening Reflection</text>
+
+  <!-- Architectural Truss Bridge -->
+  <rect x="284" y="242" width="392" height="44" rx="8" fill="#e4e2dd" stroke="#080808" stroke-width="2"/>
+  <path d="M300 286 L332 242 L364 286 L396 242 L428 286 L460 242 L492 286 L524 242 L556 286 L588 242 L620 286 L652 242" fill="none" stroke="#080808" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Arrows showing flow across bridge -->
+  <path d="M310 264 H646" stroke="#080808" stroke-width="2.2" stroke-dasharray="10 8"/>
+  <polygon points="658,264 644,257 644,271" fill="#080808"/>
+
+  <!-- LOWER BRIDGE: STRUCTURED OFFLINE CIRCLES -->
+  <rect x="314" y="324" width="332" height="92" rx="14" fill="#e4e2dd" stroke="#080808" stroke-width="1.8"/>
+  <!-- Interconnected community network nodes -->
+  <line x1="354" y1="358" x2="416" y2="346" stroke="#080808" stroke-width="1.5"/>
+  <line x1="416" y1="346" x2="480" y2="358" stroke="#080808" stroke-width="1.5"/>
+  <line x1="480" y1="358" x2="544" y2="346" stroke="#080808" stroke-width="1.5"/>
+  <line x1="544" y1="346" x2="606" y2="358" stroke="#080808" stroke-width="1.5"/>
+  <line x1="354" y1="358" x2="480" y2="358" stroke="#080808" stroke-opacity="0.3" stroke-width="1.2"/>
+  <line x1="416" y1="346" x2="544" y2="346" stroke="#080808" stroke-opacity="0.3" stroke-width="1.2"/>
+  <line x1="480" y1="358" x2="606" y2="358" stroke="#080808" stroke-opacity="0.3" stroke-width="1.2"/>
+
+  <circle cx="354" cy="358" r="8" fill="#080808"/>
+  <circle cx="416" cy="346" r="8" fill="#080808"/>
+  <circle cx="480" cy="358" r="10" fill="#080808"/>
+  <circle cx="544" cy="346" r="8" fill="#080808"/>
+  <circle cx="606" cy="358" r="8" fill="#080808"/>
+
+  <text class="bridge-title" x="480" y="388">Structured Offline Circles</text>
+  <text class="bridge-sub" x="480" y="405">Creation Salons · Peer Accountability · 21-Day Rhythms</text>
+</svg>

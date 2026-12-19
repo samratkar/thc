@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 710" role="img" aria-label="The Eight Operational Pointers arranged around the Structured Wisdom Engine">
+  <defs>
+    <style>
+      .bg { fill: #f3f1ec; }
+      .frame { fill: none; stroke: #080808; stroke-opacity: 0.14; stroke-width: 1.5; }
+      .title { font-family: 'Archivo Black', 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: 800; fill: #080808; letter-spacing: 0.5px; text-anchor: middle; }
+      .subtitle { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #6e6b65; letter-spacing: 2px; text-anchor: middle; }
+      .spoke { stroke: #080808; stroke-width: 1.8; fill: none; }
+      .node-circle { fill: #e4e2dd; stroke: #080808; stroke-width: 2; }
+      .num-badge { fill: #080808; }
+      .num-text { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 800; fill: #f3f1ec; text-anchor: middle; }
+      .hub-title { font-family: 'Archivo Black', 'Segoe UI', Arial, sans-serif; font-size: 17px; fill: #f3f1ec; text-anchor: middle; letter-spacing: 0.6px; }
+      .hub-sub { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #c8c4bc; text-anchor: middle; }
+      .node-label { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 800; fill: #080808; }
+      .node-desc { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: 500; fill: #55524d; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="960" height="710" rx="18"/>
+  <rect class="frame" x="1" y="1" width="958" height="708" rx="17"/>
+
+  <!-- Header -->
+  <text class="title" x="480" y="46">THE EIGHT OPERATIONAL POINTERS</text>
+  <text class="subtitle" x="480" y="70">SOLUTION ARCHITECTURE &amp; THE STRUCTURED WISDOM ENGINE</text>
+  <line x1="60" y1="88" x2="900" y2="88" stroke="#080808" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Subtle Orbit Ring (cx=480, cy=400, r=192) -->
+  <circle cx="480" cy="400" r="192" fill="none" stroke="#080808" stroke-opacity="0.1" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+  <!-- 8 Spokes from Center (480, 400) -->
+  <line class="spoke" x1="480" y1="310" x2="480" y2="254"/>
+  <line class="spoke" x1="544" y1="336" x2="584" y2="296"/>
+  <line class="spoke" x1="570" y1="400" x2="626" y2="400"/>
+  <line class="spoke" x1="544" y1="464" x2="584" y2="504"/>
+  <line class="spoke" x1="480" y1="490" x2="480" y2="546"/>
+  <line class="spoke" x1="416" y1="464" x2="376" y2="504"/>
+  <line class="spoke" x1="390" y1="400" x2="334" y2="400"/>
+  <line class="spoke" x1="416" y1="336" x2="376" y2="296"/>
+
+  <!-- Central Hub -->
+  <circle cx="480" cy="400" r="92" fill="#080808"/>
+  <circle cx="480" cy="400" r="84" fill="none" stroke="#e4e2dd" stroke-opacity="0.28" stroke-width="1.2"/>
+  <text class="hub-title" x="480" y="382">STRUCTURED</text>
+  <text class="hub-title" x="480" y="404">WISDOM</text>
+  <text class="hub-title" x="480" y="426">ENGINE</text>
+  <text class="hub-sub" x="480" y="448">8 Pillars · 240+ Facets</text>
+
+  <!-- 1: NORTH (480, 208) - label centered cleanly above -->
+  <text class="node-label" x="480" y="128" text-anchor="middle">Offline Circles</text>
+  <text class="node-desc" x="480" y="146" text-anchor="middle">Goal-oriented interest cohorts</text>
+  <circle class="node-circle" cx="480" cy="208" r="44"/>
+  <circle cx="480" cy="196" r="5.5" fill="#080808"/>
+  <circle cx="465" cy="204" r="4.5" fill="#6e6b65"/>
+  <circle cx="495" cy="204" r="4.5" fill="#6e6b65"/>
+  <path d="M471 220 c0 -6 18 -6 18 0" fill="#080808"/>
+  <path d="M457 220 c0 -5 14 -5 14 0 M489 220 c0 -5 14 -5 14 0" fill="#6e6b65"/>
+  <circle class="num-badge" cx="448" cy="176" r="13"/>
+  <text class="num-text" x="448" y="180">1</text>
+
+  <!-- 2: NORTHEAST (616, 264) -->
+  <circle class="node-circle" cx="616" cy="264" r="44"/>
+  <path d="M598 252 c7 0 14 3 18 7 c4 -4 11 -7 18 -7 v24 c-7 0 -14 3 -18 6 c-4 -3 -11 -6 -18 -6 z" fill="none" stroke="#080808" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="616" y1="259" x2="616" y2="282" stroke="#080808" stroke-width="2"/>
+  <circle class="num-badge" cx="648" cy="232" r="13"/>
+  <text class="num-text" x="648" y="236">2</text>
+  <text class="node-label" x="674" y="256">Philosophical Deep Dives</text>
+  <text class="node-desc" x="674" y="274">Jung, Tagore, Adler, Fromm &amp; classics</text>
+
+  <!-- 3: EAST (672, 400) -->
+  <circle class="node-circle" cx="672" cy="400" r="44"/>
+  <path d="M658 414 C658 394, 675 382, 688 384 C686 402, 672 414, 658 414 Z" fill="#080808"/>
+  <line x1="655" y1="417" x2="677" y2="395" stroke="#f3f1ec" stroke-width="1.8" stroke-linecap="round"/>
+  <circle class="num-badge" cx="704" cy="368" r="13"/>
+  <text class="num-text" x="704" y="372">3</text>
+  <text class="node-label" x="730" y="394">Flora &amp; Fauna</text>
+  <text class="node-desc" x="730" y="412">Outdoor walks &amp; ecology</text>
+
+  <!-- 4: SOUTHEAST (616, 536) -->
+  <circle class="node-circle" cx="616" cy="536" r="44"/>
+  <line x1="603" y1="518" x2="603" y2="554" stroke="#080808" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M603 520 h26 l-5 9 l5 9 h-26 z" fill="#080808"/>
+  <circle class="num-badge" cx="648" cy="504" r="13"/>
+  <text class="num-text" x="648" y="508">4</text>
+  <text class="node-label" x="674" y="528">Civic Micro-Sprints</text>
+  <text class="node-desc" x="674" y="546">Focused neighborhood drives</text>
+
+  <!-- 5: SOUTH (480, 592) - label centered cleanly below -->
+  <circle class="node-circle" cx="480" cy="592" r="44"/>
+  <polygon points="480,572 502,582 480,592 458,582" fill="#080808"/>
+  <path d="M466 587 v12 c0 5 28 5 28 0 v-12" fill="none" stroke="#080808" stroke-width="2"/>
+  <line x1="500" y1="583" x2="500" y2="598" stroke="#080808" stroke-width="1.8"/>
+  <circle class="num-badge" cx="448" cy="560" r="13"/>
+  <text class="num-text" x="448" y="564">5</text>
+  <text class="node-label" x="480" y="660" text-anchor="middle">Student Research</text>
+  <text class="node-desc" x="480" y="678" text-anchor="middle">University research collaborations</text>
+
+  <!-- 6: SOUTHWEST (344, 536) -->
+  <circle class="node-circle" cx="344" cy="536" r="44"/>
+  <circle cx="344" cy="522" r="6" fill="#080808"/>
+  <circle cx="330" cy="546" r="6" fill="#080808"/>
+  <circle cx="358" cy="546" r="6" fill="#080808"/>
+  <line x1="344" y1="522" x2="330" y2="546" stroke="#080808" stroke-width="2"/>
+  <line x1="344" y1="522" x2="358" y2="546" stroke="#080808" stroke-width="2"/>
+  <line x1="330" y1="546" x2="358" y2="546" stroke="#080808" stroke-width="2"/>
+  <circle class="num-badge" cx="312" cy="504" r="13"/>
+  <text class="num-text" x="312" y="508">6</text>
+  <text class="node-label" x="286" y="528" text-anchor="end">Founder Synthesis</text>
+  <text class="node-desc" x="286" y="546" text-anchor="end">Divide-and-conquer domain leads</text>
+
+  <!-- 7: WEST (288, 400) -->
+  <circle class="node-circle" cx="288" cy="400" r="44"/>
+  <rect x="271" y="386" width="34" height="24" rx="6" fill="#080808"/>
+  <polygon points="280,410 276,418 289,410" fill="#080808"/>
+  <circle cx="281" cy="398" r="2.2" fill="#f3f1ec"/>
+  <circle cx="288" cy="398" r="2.2" fill="#f3f1ec"/>
+  <circle cx="295" cy="398" r="2.2" fill="#f3f1ec"/>
+  <circle class="num-badge" cx="256" cy="368" r="13"/>
+  <text class="num-text" x="256" y="372">7</text>
+  <text class="node-label" x="230" y="394" text-anchor="end">Helper AI Agent</text>
+  <text class="node-desc" x="230" y="412" text-anchor="end">Clarifying human intent</text>
+
+  <!-- 8: NORTHWEST (344, 264) -->
+  <circle class="node-circle" cx="344" cy="264" r="44"/>
+  <circle cx="344" cy="264" r="16" fill="none" stroke="#080808" stroke-width="2.2"/>
+  <polygon points="344,252 349,264 344,276 339,264" fill="#080808"/>
+  <circle cx="344" cy="264" r="2.5" fill="#f3f1ec"/>
+  <circle class="num-badge" cx="312" cy="232" r="13"/>
+  <text class="num-text" x="312" y="236">8</text>
+  <text class="node-label" x="286" y="256" text-anchor="end">Non-Prescriptive Framework</text>
+  <text class="node-desc" x="286" y="274" text-anchor="end">Autonomy over rigid dogma</text>
+</svg>

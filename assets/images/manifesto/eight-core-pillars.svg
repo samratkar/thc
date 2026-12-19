@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 760" role="img" aria-label="The Architecture of Human Values: Eight Core Pillars">
+  <defs>
+    <style>
+      .bg { fill: #f3f1ec; }
+      .frame { fill: none; stroke: #080808; stroke-opacity: 0.14; stroke-width: 1.5; }
+      .title { font-family: 'Archivo Black', 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: 800; fill: #080808; letter-spacing: 0.5px; text-anchor: middle; }
+      .subtitle { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #6e6b65; letter-spacing: 2px; text-anchor: middle; }
+      .spoke { stroke: #080808; stroke-width: 2.2; }
+      .pillar-node { fill: #e4e2dd; stroke: #080808; stroke-width: 2.2; }
+      .num-badge { fill: #080808; }
+      .num-text { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 800; fill: #f3f1ec; text-anchor: middle; }
+      .pillar-name { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #080808; text-anchor: middle; }
+      .pillar-desc { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #55524d; text-anchor: middle; }
+      .center-title { font-family: 'Archivo Black', 'Segoe UI', Arial, sans-serif; font-size: 22px; fill: #f3f1ec; text-anchor: middle; letter-spacing: 0.6px; }
+      .center-sub { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #c8c4bc; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="860" height="760" rx="18"/>
+  <rect class="frame" x="1" y="1" width="858" height="758" rx="17"/>
+
+  <!-- Header -->
+  <text class="title" x="430" y="48">THE EIGHT CORE PILLARS</text>
+  <text class="subtitle" x="430" y="72">THE STRUCTURAL ARCHITECTURE OF HUMAN VALUES</text>
+  <line x1="60" y1="90" x2="800" y2="90" stroke="#080808" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Subtle Outer Ring (cx=430, cy=426, r=245) -->
+  <circle cx="430" cy="426" r="236" fill="none" stroke="#080808" stroke-opacity="0.1" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+  <!-- 8 Radial Spokes from (430, 426) -->
+  <line class="spoke" x1="430" y1="336" x2="430" y2="238"/>
+  <line class="spoke" x1="494" y1="362" x2="564" y2="292"/>
+  <line class="spoke" x1="520" y1="426" x2="618" y2="426"/>
+  <line class="spoke" x1="494" y1="490" x2="564" y2="560"/>
+  <line class="spoke" x1="430" y1="516" x2="430" y2="614"/>
+  <line class="spoke" x1="366" y1="490" x2="296" y2="560"/>
+  <line class="spoke" x1="340" y1="426" x2="242" y2="426"/>
+  <line class="spoke" x1="366" y1="362" x2="296" y2="292"/>
+
+  <!-- Center Hub -->
+  <circle cx="430" cy="426" r="92" fill="#080808"/>
+  <circle cx="430" cy="426" r="83" fill="none" stroke="#e4e2dd" stroke-opacity="0.28" stroke-width="1.2"/>
+  <text class="center-title" x="430" y="416">HUMAN</text>
+  <text class="center-title" x="430" y="442">VALUES</text>
+  <text class="center-sub" x="430" y="466">Core Architecture</text>
+
+  <!-- 1. LOVE (North: 430, 178) -->
+  <circle class="pillar-node" cx="430" cy="178" r="62"/>
+  <circle class="num-badge" cx="430" cy="116" r="14"/>
+  <text class="num-text" x="430" y="120">1</text>
+  <text class="pillar-name" x="430" y="174">Love</text>
+  <text class="pillar-desc" x="430" y="193">Honor &amp; nurture</text>
+
+  <!-- 2. COMPASSION (NE: 605, 251) -->
+  <circle class="pillar-node" cx="605" cy="251" r="62"/>
+  <circle class="num-badge" cx="649" cy="207" r="14"/>
+  <text class="num-text" x="649" y="211">2</text>
+  <text class="pillar-name" x="605" y="247">Compassion</text>
+  <text class="pillar-desc" x="605" y="266">Alleviate suffering</text>
+
+  <!-- 3. INTEGRITY (East: 678, 426) -->
+  <circle class="pillar-node" cx="678" cy="426" r="62"/>
+  <circle class="num-badge" cx="740" cy="426" r="14"/>
+  <text class="num-text" x="740" y="430">3</text>
+  <text class="pillar-name" x="678" y="422">Integrity</text>
+  <text class="pillar-desc" x="678" y="441">Aligned action</text>
+
+  <!-- 4. JUSTICE (SE: 605, 601) -->
+  <circle class="pillar-node" cx="605" cy="601" r="62"/>
+  <circle class="num-badge" cx="649" cy="645" r="14"/>
+  <text class="num-text" x="649" y="649">4</text>
+  <text class="pillar-name" x="605" y="597">Justice</text>
+  <text class="pillar-desc" x="605" y="616">Fairness &amp; equity</text>
+
+  <!-- 5. RESPECT (South: 430, 674) -->
+  <circle class="pillar-node" cx="430" cy="674" r="62"/>
+  <circle class="num-badge" cx="430" cy="736" r="14"/>
+  <text class="num-text" x="430" y="740">5</text>
+  <text class="pillar-name" x="430" y="670">Respect</text>
+  <text class="pillar-desc" x="430" y="689">Intrinsic dignity</text>
+
+  <!-- 6. RESPONSIBILITY (SW: 255, 601) -->
+  <circle class="pillar-node" cx="255" cy="601" r="62"/>
+  <circle class="num-badge" cx="211" cy="645" r="14"/>
+  <text class="num-text" x="211" y="649">6</text>
+  <text class="pillar-name" x="255" y="597">Responsibility</text>
+  <text class="pillar-desc" x="255" y="616">Ownership &amp; care</text>
+
+  <!-- 7. WISDOM (West: 182, 426) -->
+  <circle class="pillar-node" cx="182" cy="426" r="62"/>
+  <circle class="num-badge" cx="120" cy="426" r="14"/>
+  <text class="num-text" x="120" y="430">7</text>
+  <text class="pillar-name" x="182" y="422">Wisdom</text>
+  <text class="pillar-desc" x="182" y="441">Discernment</text>
+
+  <!-- 8. COURAGE (NW: 255, 251) -->
+  <circle class="pillar-node" cx="255" cy="251" r="62"/>
+  <circle class="num-badge" cx="211" cy="207" r="14"/>
+  <text class="num-text" x="211" y="211">8</text>
+  <text class="pillar-name" x="255" y="247">Courage</text>
+  <text class="pillar-desc" x="255" y="266">Moral strength</text>
+</svg>

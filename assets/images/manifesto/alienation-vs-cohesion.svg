@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" role="img" aria-label="Progression of Human Connection: Alienation vs. Evolutionary Cohesion">
+  <defs>
+    <style>
+      .bg { fill: #f3f1ec; }
+      .frame { fill: none; stroke: #080808; stroke-opacity: 0.14; stroke-width: 1.5; }
+      .title { font-family: 'Archivo Black', 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: 800; fill: #080808; letter-spacing: 0.5px; text-anchor: middle; }
+      .subtitle { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #6e6b65; letter-spacing: 2.2px; text-anchor: middle; }
+      .col-head { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #080808; letter-spacing: 1px; text-anchor: middle; }
+      .card { fill: #e4e2dd; stroke: #080808; stroke-opacity: 0.16; stroke-width: 1.25; }
+      .card-dark { fill: #080808; }
+      .label-bold { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #080808; }
+      .label-sub { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #55524d; }
+      .label-inv { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #f3f1ec; text-anchor: middle; }
+      .label-inv-sub { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 500; fill: #c8c4bc; text-anchor: middle; }
+      .broken-line { stroke: #6e6b65; stroke-width: 1.8; stroke-dasharray: 5 5; fill: none; }
+      .solid-line { stroke: #080808; stroke-width: 2; fill: none; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="960" height="620" rx="18"/>
+  <rect class="frame" x="1" y="1" width="958" height="618" rx="17"/>
+
+  <!-- Header -->
+  <text class="title" x="480" y="48">PROGRESSION OF HUMAN CONNECTION</text>
+  <text class="subtitle" x="480" y="72">ALIENATION VS. EVOLUTIONARY COHESION</text>
+  <line x1="60" y1="90" x2="900" y2="90" stroke="#080808" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Center Divider -->
+  <line x1="480" y1="108" x2="480" y2="588" stroke="#080808" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <polygon points="472,332 490,348 472,364" fill="#e4e2dd" stroke="#080808" stroke-opacity="0.22" stroke-width="1.2"/>
+
+  <!-- LEFT COLUMN: MODERN ALIENATION & ISOLATION -->
+  <text class="col-head" x="240" y="122">MODERN ALIENATION &amp; ISOLATION</text>
+
+  <!-- Central Algorithm Hub -->
+  <rect class="card-dark" x="165" y="274" width="150" height="74" rx="14"/>
+  <circle cx="240" cy="296" r="3" fill="#e4e2dd"/>
+  <circle cx="222" cy="306" r="2.5" fill="#c8c4bc"/>
+  <circle cx="258" cy="306" r="2.5" fill="#c8c4bc"/>
+  <line x1="240" y1="296" x2="222" y2="306" stroke="#c8c4bc" stroke-width="1"/>
+  <line x1="240" y1="296" x2="258" y2="306" stroke="#c8c4bc" stroke-width="1"/>
+  <text class="label-inv" x="240" y="325">ALGORITHM FEED</text>
+  <text class="label-inv-sub" x="240" y="340">Synthetic Data Streams</text>
+
+  <!-- Broken links between isolated pods -->
+  <line class="broken-line" x1="130" y1="215" x2="185" y2="274"/>
+  <line class="broken-line" x1="350" y1="215" x2="295" y2="274"/>
+  <line class="broken-line" x1="130" y1="420" x2="185" y2="348"/>
+  <line class="broken-line" x1="350" y1="420" x2="295" y2="348"/>
+
+  <!-- Severed peer-to-peer links with X badges -->
+  <line class="broken-line" x1="196" y1="186" x2="284" y2="186"/>
+  <circle cx="240" cy="186" r="11" fill="#f3f1ec" stroke="#080808" stroke-width="1.5"/>
+  <path d="M236 182 L244 190 M244 182 L236 190" stroke="#080808" stroke-width="1.8" stroke-linecap="round"/>
+
+  <line class="broken-line" x1="196" y1="454" x2="284" y2="454"/>
+  <circle cx="240" cy="454" r="11" fill="#f3f1ec" stroke="#080808" stroke-width="1.5"/>
+  <path d="M236 450 L244 458 M244 450 L236 458" stroke="#080808" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Isolated Screen Pods (4 corners on left) -->
+  <!-- Top Left Pod: Declining Trust -->
+  <rect class="card" x="42" y="148" width="154" height="76" rx="12"/>
+  <path d="M58 172 L70 178 L80 174 L92 186" fill="none" stroke="#080808" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="94,188 86,187 91,181" fill="#080808"/>
+  <text class="label-bold" x="58" y="204">Declining Peer Trust</text>
+  <text class="label-sub" x="58" y="217">Institutional reliance</text>
+
+  <!-- Top Right Pod: Digital Screens -->
+  <rect class="card" x="284" y="148" width="154" height="76" rx="12"/>
+  <rect x="300" y="164" width="24" height="17" rx="3" fill="none" stroke="#080808" stroke-width="1.8"/>
+  <line x1="307" y1="185" x2="317" y2="185" stroke="#080808" stroke-width="1.8" stroke-linecap="round"/>
+  <text class="label-bold" x="300" y="204">Digital Cocooning</text>
+  <text class="label-sub" x="300" y="217">Screen-mediated life</text>
+
+  <!-- Bottom Left Pod: Broken Social Links -->
+  <rect class="card" x="42" y="416" width="154" height="76" rx="12"/>
+  <circle cx="65" cy="438" r="6" fill="none" stroke="#080808" stroke-width="1.8"/>
+  <circle cx="88" cy="438" r="6" fill="none" stroke="#080808" stroke-width="1.8"/>
+  <line x1="73" y1="433" x2="80" y2="443" stroke="#080808" stroke-width="1.8"/>
+  <text class="label-bold" x="58" y="468">Broken Social Links</text>
+  <text class="label-sub" x="58" y="481">Atomized individuals</text>
+
+  <!-- Bottom Right Pod: Hyper-Frictionless Life -->
+  <rect class="card" x="284" y="416" width="154" height="76" rx="12"/>
+  <rect x="302" y="429" width="14" height="22" rx="2.5" fill="none" stroke="#080808" stroke-width="1.8"/>
+  <circle cx="309" cy="447" r="1.2" fill="#080808"/>
+  <text class="label-bold" x="300" y="468">Hyper-Frictionless</text>
+  <text class="label-sub" x="300" y="481">Delivery &amp; isolation</text>
+
+  <!-- Left Footer Summary -->
+  <rect x="42" y="518" width="396" height="58" rx="12" fill="#e4e2dd" stroke="#080808" stroke-opacity="0.16"/>
+  <text class="label-bold" x="240" y="542" text-anchor="middle">Result: Chronic Loneliness &amp; Value-Action Gap</text>
+  <text class="label-sub" x="240" y="560" text-anchor="middle">WHO flags social isolation risk as comparable to 15 cigarettes/day</text>
+
+  <!-- RIGHT COLUMN: EVOLUTIONARY BIOLOGY PERSPECTIVE -->
+  <text class="col-head" x="720" y="122">EVOLUTIONARY BIOLOGY PERSPECTIVE</text>
+
+  <!-- Solid Connection Spokes -->
+  <line class="solid-line" x1="720" y1="262" x2="625" y2="215"/>
+  <line class="solid-line" x1="720" y1="262" x2="815" y2="215"/>
+  <line class="solid-line" x1="720" y1="366" x2="625" y2="416"/>
+  <line class="solid-line" x1="720" y1="366" x2="815" y2="416"/>
+
+  <!-- Central Community Circle -->
+  <circle cx="720" cy="314" r="66" fill="#e4e2dd" stroke="#080808" stroke-width="2.2"/>
+  <circle cx="720" cy="314" r="56" fill="#f3f1ec" stroke="#080808" stroke-opacity="0.15" stroke-width="1"/>
+  <!-- 4 human figures in circle -->
+  <circle cx="720" cy="285" r="6" fill="#080808"/>
+  <circle cx="696" cy="306" r="6" fill="#080808"/>
+  <circle cx="744" cy="306" r="6" fill="#080808"/>
+  <circle cx="720" cy="336" r="6" fill="#080808"/>
+  <path d="M700 301 L715 289 M725 289 L740 301 M699 312 L714 333 M741 312 L726 333" stroke="#080808" stroke-width="2" stroke-linecap="round"/>
+  <text class="label-bold" x="720" y="362" text-anchor="middle">SHARED COHESION</text>
+
+  <!-- Top Left Card: Scientific Validation -->
+  <rect class="card" x="522" y="148" width="172" height="82" rx="12"/>
+  <circle cx="542" cy="170" r="8" fill="#080808"/>
+  <path d="M538 170 L541 173 L546 167" fill="none" stroke="#f3f1ec" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="label-bold" x="556" y="174">Scientific Validation</text>
+  <text class="label-sub" x="534" y="195">Harvard 80-year study:</text>
+  <text class="label-sub" x="534" y="210">Close ties drive longevity</text>
+
+  <!-- Top Right Card: Biophilia & Nature -->
+  <rect class="card" x="746" y="148" width="172" height="82" rx="12"/>
+  <path d="M766 178 C766 166, 778 160, 782 162 C780 174, 773 178, 766 178 Z" fill="#080808"/>
+  <line x1="764" y1="180" x2="774" y2="170" stroke="#f3f1ec" stroke-width="1.2"/>
+  <text class="label-bold" x="790" y="174">Biophilia &amp; Nature</text>
+  <text class="label-sub" x="758" y="195">Natural restorative rhythms</text>
+  <text class="label-sub" x="758" y="210">lower stress &amp; cortisol</text>
+
+  <!-- Bottom Left Card: High-Trust Circles -->
+  <rect class="card" x="522" y="410" width="172" height="82" rx="12"/>
+  <rect x="534" y="424" width="22" height="22" rx="4" fill="#080808"/>
+  <path d="M541 424 v6 m3 -6 v7 m3 -7 v6" stroke="#f3f1ec" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M541 446 v-6 m3 6 v-7 m3 7 v-6" stroke="#f3f1ec" stroke-width="1.6" stroke-linecap="round"/>
+  <text class="label-bold" x="562" y="439">High-Trust Circles</text>
+  <text class="label-sub" x="534" y="460">Beyond nuclear isolation</text>
+  <text class="label-sub" x="534" y="475">into open communities</text>
+
+  <!-- Bottom Right Card: Mutual Aid & Co-Creation -->
+  <rect class="card" x="746" y="410" width="172" height="82" rx="12"/>
+  <circle cx="766" cy="434" r="9" fill="none" stroke="#080808" stroke-width="1.8"/>
+  <path d="M762 434 h8 M766 430 v8" stroke="#080808" stroke-width="1.8" stroke-linecap="round"/>
+  <text class="label-bold" x="782" y="438">Mutual Aid</text>
+  <text class="label-sub" x="758" y="460">Cooperation &amp; co-creation</text>
+  <text class="label-sub" x="758" y="475">cultivate resilience</text>
+
+  <!-- Right Footer Summary -->
+  <rect x="522" y="518" width="396" height="58" rx="12" fill="#080808"/>
+  <text class="label-inv" x="720" y="542">Result: Moral Muscle Memory &amp; Belonging</text>
+  <text class="label-inv-sub" x="720" y="560">Cooperation and deep relational bonds are our evolutionary design</text>
+</svg>

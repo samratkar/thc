@@ -1,0 +1,3 @@
+{% assign assets_url = '/assets/' | relative_url %}
+{% assign assets_src = 'src="' | append: assets_url %}
+{{ content | replace: 'src="../assets/', assets_src | replace: 'src="./assets/', assets_src | replace: 'src="assets/', assets_src | replace: 'src="/assets/', assets_src }}

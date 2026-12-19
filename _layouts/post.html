@@ -36,7 +36,7 @@ layout: default
 
     <div class="prose-card">
       <div class="prose">
-        {{ content }}
+        {% include rendered-content.html %}
       </div>
 
       {% if page.tags.size > 0 %}

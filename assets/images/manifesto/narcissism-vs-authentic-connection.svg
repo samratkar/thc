@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-label="Narcissism vs. Authentic Connection: The Central Thesis, Section 4.1">
+  <defs>
+    <style>
+      .bg { fill: #f3f1ec; }
+      .frame { fill: none; stroke: #080808; stroke-opacity: 0.14; stroke-width: 1.5; }
+      .title { font-family: 'Archivo Black', 'Segoe UI', Arial, sans-serif; font-size: 23px; font-weight: 800; fill: #080808; letter-spacing: 0.5px; text-anchor: middle; }
+      .subtitle { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #6e6b65; letter-spacing: 2px; text-anchor: middle; }
+      .side-head { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #080808; letter-spacing: 1px; text-anchor: middle; }
+      .q-title-light { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 12.5px; font-weight: 800; fill: #f3f1ec; text-anchor: middle; }
+      .q-sub-light { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 500; fill: #d0ccc4; text-anchor: middle; }
+      .q-title-dark { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 12.5px; font-weight: 800; fill: #080808; text-anchor: middle; }
+      .q-sub-dark { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 600; fill: #3f3d39; text-anchor: middle; }
+      .hub-label { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 800; fill: #080808; text-anchor: middle; letter-spacing: 0.4px; }
+      .shadow-label { font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 800; fill: #6e6b65; text-anchor: middle; letter-spacing: 1px; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="960" height="600" rx="18"/>
+  <rect class="frame" x="1" y="1" width="958" height="598" rx="17"/>
+
+  <!-- Header -->
+  <text class="title" x="480" y="46">NARCISSISM VS. AUTHENTIC CONNECTION</text>
+  <text class="subtitle" x="480" y="70">THE CENTRAL THESIS — SECTION 4.1 (THE SHADOW TERRAIN)</text>
+  <line x1="60" y1="88" x2="900" y2="88" stroke="#080808" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- LEFT CIRCLE: NARCISSISTIC BEHAVIOR (cx=238, cy=336, r=182) -->
+  <text class="side-head" x="238" y="128">NARCISSISTIC BEHAVIOR</text>
+
+  <!-- 4 Fragmented Quadrants -->
+  <!-- Top Left Quadrant -->
+  <path d="M234,332 L234,154 A182,182 0 0,0 56,332 Z" fill="#17191c"/>
+  <!-- Top Right Quadrant -->
+  <path d="M242,332 L420,332 A182,182 0 0,0 242,154 Z" fill="#2c3239"/>
+  <!-- Bottom Left Quadrant -->
+  <path d="M234,340 L56,340 A182,182 0 0,0 234,518 Z" fill="#23282d"/>
+  <!-- Bottom Right Quadrant -->
+  <path d="M242,340 L242,518 A182,182 0 0,0 420,340 Z" fill="#121417"/>
+
+  <!-- Jagged fracture lines separating quadrants -->
+  <path d="M54,336 L112,326 L152,344 L195,330 L282,342 L332,328 L382,342 L422,336" fill="none" stroke="#f3f1ec" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M238,152 L228,204 L248,252 L232,300 L246,382 L228,434 L244,480 L238,520" fill="none" stroke="#f3f1ec" stroke-width="4.5" stroke-linejoin="round"/>
+
+  <!-- Quadrant 1 (Top Left): Supply Seeking -->
+  <circle cx="164" cy="236" r="10" fill="none" stroke="#f3f1ec" stroke-width="1.8"/>
+  <path d="M144 236 h10 M184 236 h-10 M164 216 v10" stroke="#f3f1ec" stroke-width="1.8" stroke-linecap="round"/>
+  <text class="q-title-light" x="164" y="268">SUPPLY SEEKING</text>
+  <text class="q-sub-light" x="164" y="284">A means to feel important</text>
+
+  <!-- Quadrant 2 (Top Right): Gaslighting -->
+  <ellipse cx="312" cy="234" rx="11" ry="15" fill="none" stroke="#f3f1ec" stroke-width="1.8"/>
+  <path d="M306 225 L316 234 L308 242" fill="none" stroke="#f3f1ec" stroke-width="1.5"/>
+  <text class="q-title-light" x="312" y="268">GASLIGHTING</text>
+  <text class="q-sub-light" x="312" y="284">Invalidating feelings</text>
+
+  <!-- Quadrant 3 (Bottom Left): Manipulation -->
+  <line x1="150" y1="372" x2="182" y2="372" stroke="#f3f1ec" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="156" y1="372" x2="156" y2="388" stroke="#d0ccc4" stroke-width="1.3"/>
+  <line x1="176" y1="372" x2="176" y2="388" stroke="#d0ccc4" stroke-width="1.3"/>
+  <circle cx="156" cy="392" r="4" fill="#f3f1ec"/>
+  <circle cx="176" cy="392" r="4" fill="#f3f1ec"/>
+  <text class="q-title-light" x="168" y="416">MANIPULATION</text>
+  <text class="q-sub-light" x="168" y="432">Seeking control</text>
+
+  <!-- Quadrant 4 (Bottom Right): Emotional Destruction -->
+  <path d="M308 374 c-5 -6 -13 -2 -13 5 c0 6 13 14 13 14 s13 -8 13 -14 c0 -7 -8 -11 -13 -5 z" fill="none" stroke="#f3f1ec" stroke-width="1.8"/>
+  <path d="M308 374 L305 382 L311 386 L307 393" fill="none" stroke="#f3f1ec" stroke-width="1.6"/>
+  <text class="q-title-light" x="308" y="416">EMOTIONAL DECAY</text>
+  <text class="q-sub-light" x="308" y="432">Mentally exhausting</text>
+
+  <!-- Left Center Hub -->
+  <rect x="176" y="314" width="124" height="44" rx="22" fill="#f3f1ec" stroke="#080808" stroke-width="2"/>
+  <text class="hub-label" x="238" y="334">NARCISSISTIC</text>
+  <text class="hub-label" x="238" y="348">BEHAVIOR</text>
+
+  <!-- CENTER DIVIDER -->
+  <line x1="480" y1="246" x2="480" y2="394" stroke="#080808" stroke-opacity="0.22" stroke-width="1.5"/>
+  <line x1="444" y1="336" x2="516" y2="336" stroke="#080808" stroke-width="2"/>
+  <polygon points="438,336 448,330 448,342" fill="#080808"/>
+  <polygon points="522,336 512,330 512,342" fill="#080808"/>
+  <rect x="434" y="400" width="92" height="36" rx="8" fill="#e4e2dd" stroke="#080808" stroke-opacity="0.16"/>
+  <text class="shadow-label" x="480" y="416">THE SHADOW</text>
+  <text class="shadow-label" x="480" y="430">TERRAIN</text>
+
+  <!-- RIGHT CIRCLE: AUTHENTIC HUMAN CONNECTION (cx=722, cy=336, r=182) -->
+  <text class="side-head" x="722" y="128">AUTHENTIC HUMAN CONNECTION</text>
+
+  <!-- Outer Ring -->
+  <circle cx="722" cy="336" r="182" fill="#e4e2dd" stroke="#080808" stroke-width="2"/>
+
+  <!-- 4 Harmonious Quadrants in Warm Editorial Tones -->
+  <path d="M722,336 L722,158 A178,178 0 0,0 544,336 Z" fill="#dfd3b8"/>
+  <path d="M722,336 L900,336 A178,178 0 0,0 722,158 Z" fill="#cde0da"/>
+  <path d="M722,336 L544,336 A178,178 0 0,0 722,514 Z" fill="#c7d6d5"/>
+  <path d="M722,336 L722,514 A178,178 0 0,0 900,336 Z" fill="#d9e3cf"/>
+
+  <!-- Smooth Divider Curves -->
+  <line x1="544" y1="336" x2="900" y2="336" stroke="#f3f1ec" stroke-width="3.5"/>
+  <line x1="722" y1="158" x2="722" y2="514" stroke="#f3f1ec" stroke-width="3.5"/>
+
+  <!-- Quadrant 1 (Top Left): Mutual Trust -->
+  <path d="M648 224 l10 4 v9 c0 7 -4 12 -10 15 c-6 -3 -10 -8 -10 -15 v-9 z" fill="none" stroke="#080808" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M643 238 l3.5 3.5 l6.5 -6.5" fill="none" stroke="#080808" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="q-title-dark" x="648" y="270">MUTUAL TRUST</text>
+  <text class="q-sub-dark" x="648" y="286">Secure belonging</text>
+
+  <!-- Quadrant 2 (Top Right): Vulnerability -->
+  <path d="M796 230 c-4.5 -5.5 -12 -2 -12 4.5 c0 5.5 12 13 12 13 s12 -7.5 12 -13 c0 -6.5 -7.5 -10 -12 -4.5 z" fill="#080808"/>
+  <text class="q-title-dark" x="796" y="270">VULNERABILITY</text>
+  <text class="q-sub-dark" x="796" y="286">Honest openness</text>
+
+  <!-- Quadrant 3 (Bottom Left): Healthy Boundaries -->
+  <circle cx="654" cy="382" r="12" fill="none" stroke="#080808" stroke-width="2.2"/>
+  <circle cx="654" cy="382" r="5.5" fill="none" stroke="#080808" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text class="q-title-dark" x="654" y="414">BOUNDARIES</text>
+  <text class="q-sub-dark" x="654" y="430">Respecting autonomy</text>
+
+  <!-- Quadrant 4 (Bottom Right): Empathy -->
+  <circle cx="782" cy="378" r="5.5" fill="#080808"/>
+  <circle cx="802" cy="378" r="5.5" fill="#080808"/>
+  <path d="M774 393 c0 -5 16 -5 16 0 M794 393 c0 -5 16 -5 16 0" fill="none" stroke="#080808" stroke-width="2" stroke-linecap="round"/>
+  <text class="q-title-dark" x="792" y="414">EMPATHY</text>
+  <text class="q-sub-dark" x="792" y="430">Active compassion</text>
+
+  <!-- Right Center Hub -->
+  <rect x="656" y="314" width="132" height="44" rx="22" fill="#080808"/>
+  <text class="q-title-light" x="722" y="334" font-size="10.5">AUTHENTIC</text>
+  <text class="q-title-light" x="722" y="348" font-size="10.5">CONNECTION</text>
+
+  <!-- Bottom Caption Strip -->
+  <text class="side-head" x="238" y="556">Control &amp; Isolation</text>
+  <text class="side-head" x="722" y="556">Real Love &amp; Accountability</text>
+</svg>
